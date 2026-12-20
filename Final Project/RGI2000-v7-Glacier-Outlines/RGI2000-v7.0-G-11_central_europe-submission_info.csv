@@ -1,0 +1,3 @@
+"subm_id","n_outlines","area_km2","anlys_time","release_dt","proc_desc","chief_affl","submitters","analysts","rc_id"
+715,45,4.182548287493021,"2020-05-14T00:00:00","2020-05-27T09:00:00","Manual digitization; Manual digitization of glacier outlines from imagery","Instituto Pirenaico de Ecologia (CSIC); Institute of Pyrenees Ecology","Izagirre, Eñaut","Izagirre, Eñaut",35
+731,4034,2120.0642146721034,"2021-09-01T00:00:00","2021-10-09T09:00:00","Semi-automated glacier classification; The outlines are derived from 11 Landsat scenes acquired in 2003.","University of Zurich-Irchel","Paul, Frank","Frey, Holger; Le Bris, Raymond; Paul, Frank; Rastner, Philipp",30
